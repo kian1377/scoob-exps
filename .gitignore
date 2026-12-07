@@ -3,3 +3,5 @@ camsci-streams/
 
 *.mp4
 
+*unpacked*
+*campr*.fits
